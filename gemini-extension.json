@@ -1,0 +1,14 @@
+{
+  "name": "monolytics",
+  "version": "1.0.0",
+  "description": "Search website visits, read visit summaries and replay links, and manage surveys in Monolytics.",
+  "mcpServers": {
+    "monolytics": {
+      "url": "https://api.monolytics.app/mcp",
+      "type": "http",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
